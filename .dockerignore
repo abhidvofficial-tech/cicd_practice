@@ -1,0 +1,14 @@
+.git
+.github
+.venv
+**/__pycache__
+**/.pytest_cache
+**/.coverage
+**/coverage.xml
+infra
+argocd
+helm
+sonar-project.properties
+Jenkinsfile
+compose.yaml
+README.md

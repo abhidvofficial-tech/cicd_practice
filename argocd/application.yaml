@@ -1,0 +1,25 @@
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  name: cicd-practice
+  namespace: argocd
+spec:
+  project: default
+  source:
+    repoURL: https://github.com/YOUR_ORG/cicd-practice.git
+    targetRevision: main
+    path: helm/cicd-practice
+    helm:
+      valuesObject:
+        image:
+          repository: 123456789012.dkr.ecr.us-east-1.amazonaws.com/cicd-practice
+          tag: replace-with-pushed-commit-sha
+  destination:
+    server: https://kubernetes.default.svc
+    namespace: cicd-practice
+  syncPolicy:
+    automated:
+      prune: true
+      selfHeal: true
+    syncOptions:
+      - CreateNamespace=true

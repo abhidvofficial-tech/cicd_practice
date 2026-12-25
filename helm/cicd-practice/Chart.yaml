@@ -1,0 +1,6 @@
+apiVersion: v2
+name: cicd-practice
+description: A small Flask service for CI/CD pipeline practice
+type: application
+version: 0.1.0
+appVersion: "1.0.0"

@@ -1,0 +1,6 @@
+workflow-aggregator
+git
+sonar
+junit
+coverage
+ws-cleanup
